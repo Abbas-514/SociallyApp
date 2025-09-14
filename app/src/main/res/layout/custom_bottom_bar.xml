@@ -1,0 +1,83 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:background="@android:color/white"
+    android:gravity="center"
+    android:weightSum="5">
+
+    <ImageButton
+        android:id="@+id/navHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/ic_home_selector"
+        android:background="@null"
+        android:scaleType="centerInside"
+        app:tint="#9F5053" />
+
+    <ImageButton
+        android:id="@+id/navSearch"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/ic_search_selector"
+        android:background="@null"
+        android:scaleType="centerInside"
+        app:tint="#9F5053" />
+
+    <ImageButton
+        android:id="@+id/navCreate"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/ic_create_selector"
+        android:background="@null"
+        android:scaleType="centerInside"
+        app:tint="#9F5053" />
+
+    <ImageButton
+        android:id="@+id/navLike"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:src="@drawable/ic_like_selector"
+        android:background="@null"
+        android:scaleType="centerInside"
+        app:tint="#9F5053" />
+
+    <!-- Profile picture with circular selector border -->
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center">
+
+        <FrameLayout
+            android:id="@+id/navProfileContainer"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:foreground="@drawable/profile_border_selector"
+            android:padding="2dp"
+            android:layout_gravity="center">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/navProfileCard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:id="@+id/navProfile"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/profile"
+                    android:scaleType="centerCrop"/>
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+    </FrameLayout>
+
+</LinearLayout>

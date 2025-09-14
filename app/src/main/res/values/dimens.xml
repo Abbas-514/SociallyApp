@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Typical status bar height (approx). If you need exact device values you can compute programmatically. -->
+    <dimen name="status_bar_height">24dp</dimen>
+</resources>
